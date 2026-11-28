@@ -1,0 +1,329 @@
+{
+  "name": "zovo-radon-report-viewer",
+  "displayName": "Radon Report Viewer",
+  "description": "Inspect Python Radon JSON complexity and maintainability reports offline. Rank cyclomatic complexity grades A-F, hotspots, nested closures, and module scores locally.",
+  "version": "0.1.0",
+  "publisher": "zovo",
+  "license": "MIT",
+  "icon": "icon.png",
+  "galleryBanner": {
+    "color": "#0F172A",
+    "theme": "dark"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/theluckystrike/zovo-radon-report-viewer"
+  },
+  "bugs": {
+    "url": "https://github.com/theluckystrike/zovo-radon-report-viewer/issues"
+  },
+  "homepage": "https://github.com/theluckystrike/zovo-radon-report-viewer#readme",
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other",
+    "Visualization"
+  ],
+  "keywords": [
+    "radon",
+    "python",
+    "complexity",
+    "cyclomatic",
+    "maintainability",
+    "code-quality",
+    "metrics",
+    "static-analysis",
+    "json",
+    "report",
+    "offline",
+    "viewer"
+  ],
+  "main": "./src/extension.js",
+  "activationEvents": [
+    "onCustomEditor:zovo-radon.viewer",
+    "onCommand:zovoRadon.openWith",
+    "onCommand:zovoRadon.openSample",
+    "onCommand:zovoRadon.openWalkthrough",
+    "onCommand:zovoRadon.auditRadon",
+    "onCommand:zovoRadon.diffRadon",
+    "onCommand:zovoRadon.exportRadonInventory",
+    "onCommand:zovoRadon.zovoPro.auditRadon",
+    "onCommand:zovoRadon.zovoPro.diffRadon",
+    "onCommand:zovoRadon.zovoPro.exportRadonInventory",
+    "onCommand:zovoRadon.zovoTitle.auditRadon",
+    "onCommand:zovoRadon.zovoTitle.diffRadon",
+    "onCommand:zovoRadon.zovoTitle.exportRadonInventory",
+    "onCommand:zovoRadon.enterLicense",
+    "onCommand:zovoRadon.licenseStatus",
+    "onCommand:zovoRadon.removeLicense",
+    "onCommand:zovoRadon.openRate",
+    "onCommand:zovoRadon.openTools",
+    "onCommand:zovoRadon.openPro",
+    "onUri"
+  ],
+  "contributes": {
+    "customEditors": [
+      {
+        "viewType": "zovo-radon.viewer",
+        "displayName": "Radon Report Viewer",
+        "priority": "default",
+        "selector": [
+          {
+            "filenamePattern": "*.radon.json"
+          },
+          {
+            "filenamePattern": "*.radon-cc.json"
+          },
+          {
+            "filenamePattern": "radon.json"
+          },
+          {
+            "filenamePattern": "radon-report.json"
+          }
+        ]
+      }
+    ],
+    "commands": [
+      {
+        "command": "zovoRadon.openWith",
+        "title": "Open in Radon Report Viewer",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.openSample",
+        "title": "Open Sample Radon Report",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.openWalkthrough",
+        "title": "Open Getting Started",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.auditRadon",
+        "title": "Audit Radon complexity report (Pro, 1 free try)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.diffRadon",
+        "title": "Compare two Radon reports (Pro, 1 free try)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.exportRadonInventory",
+        "title": "Export Radon complexity inventory (Pro, 1 free try)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.zovoPro.auditRadon",
+        "title": "Audit Radon complexity report (Pro)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.zovoPro.diffRadon",
+        "title": "Compare two Radon reports (Pro)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.zovoPro.exportRadonInventory",
+        "title": "Export Radon complexity inventory (Pro)",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.zovoTitle.auditRadon",
+        "title": "Audit Radon complexity report (Pro)",
+        "category": "Radon Report Viewer",
+        "icon": "$(shield)"
+      },
+      {
+        "command": "zovoRadon.zovoTitle.diffRadon",
+        "title": "Compare two Radon reports (Pro)",
+        "category": "Radon Report Viewer",
+        "icon": "$(diff)"
+      },
+      {
+        "command": "zovoRadon.zovoTitle.exportRadonInventory",
+        "title": "Export Radon complexity inventory (Pro)",
+        "category": "Radon Report Viewer",
+        "icon": "$(export)"
+      },
+      {
+        "command": "zovoRadon.enterLicense",
+        "title": "Enter Zovo Pro License Key",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.licenseStatus",
+        "title": "Zovo Pro License Status",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.removeLicense",
+        "title": "Remove Zovo Pro License Key",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.openRate",
+        "title": "Rate Radon Report Viewer",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.openTools",
+        "title": "More Free Zovo Tools",
+        "category": "Radon Report Viewer"
+      },
+      {
+        "command": "zovoRadon.openPro",
+        "title": "Zovo Pro",
+        "category": "Radon Report Viewer"
+      }
+    ],
+    "menus": {
+      "explorer/context": [
+        {
+          "command": "zovoRadon.openWith",
+          "when": "resourceFilename =~ /\\.json$/i && !explorerResourceIsFolder",
+          "group": "navigation@1"
+        },
+        {
+          "command": "zovoRadon.zovoPro.auditRadon",
+          "when": "(resourceFilename =~ /\\.json$/i || explorerResourceIsFolder) && config.zovoRadon.showProTools",
+          "group": "zovoPro@1"
+        },
+        {
+          "command": "zovoRadon.zovoPro.diffRadon",
+          "when": "resourceFilename =~ /\\.json$/i && !explorerResourceIsFolder && config.zovoRadon.showProTools",
+          "group": "zovoPro@2"
+        },
+        {
+          "command": "zovoRadon.zovoPro.exportRadonInventory",
+          "when": "resourceFilename =~ /\\.json$/i && !explorerResourceIsFolder && config.zovoRadon.showProTools",
+          "group": "zovoPro@3"
+        }
+      ],
+      "editor/title": [
+        {
+          "command": "zovoRadon.zovoTitle.auditRadon",
+          "when": "activeCustomEditorId == zovo-radon.viewer && config.zovoRadon.showProTools",
+          "group": "navigation@1"
+        },
+        {
+          "command": "zovoRadon.zovoTitle.diffRadon",
+          "when": "activeCustomEditorId == zovo-radon.viewer && config.zovoRadon.showProTools",
+          "group": "navigation@2"
+        },
+        {
+          "command": "zovoRadon.zovoTitle.exportRadonInventory",
+          "when": "activeCustomEditorId == zovo-radon.viewer && config.zovoRadon.showProTools",
+          "group": "navigation@3"
+        }
+      ],
+      "commandPalette": [
+        {
+          "command": "zovoRadon.auditRadon",
+          "when": "config.zovoRadon.showProTools"
+        },
+        {
+          "command": "zovoRadon.diffRadon",
+          "when": "config.zovoRadon.showProTools"
+        },
+        {
+          "command": "zovoRadon.exportRadonInventory",
+          "when": "config.zovoRadon.showProTools"
+        },
+        {
+          "command": "zovoRadon.zovoPro.auditRadon",
+          "when": "false"
+        },
+        {
+          "command": "zovoRadon.zovoPro.diffRadon",
+          "when": "false"
+        },
+        {
+          "command": "zovoRadon.zovoPro.exportRadonInventory",
+          "when": "false"
+        },
+        {
+          "command": "zovoRadon.zovoTitle.auditRadon",
+          "when": "false"
+        },
+        {
+          "command": "zovoRadon.zovoTitle.diffRadon",
+          "when": "false"
+        },
+        {
+          "command": "zovoRadon.zovoTitle.exportRadonInventory",
+          "when": "false"
+        }
+      ]
+    },
+    "configuration": {
+      "title": "Radon Report Viewer",
+      "properties": {
+        "zovoRadon.maxFileMB": {
+          "type": "number",
+          "default": 32,
+          "minimum": 1,
+          "maximum": 256,
+          "description": "Radon JSON reports up to this size open in Radon Report Viewer."
+        },
+        "zovoRadon.pageSize": {
+          "type": "number",
+          "default": 100,
+          "minimum": 20,
+          "maximum": 500,
+          "description": "Complexity block rows shown on one page."
+        },
+        "zovoRadon.showProTools": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the Zovo Pro tools (complexity audit, report diff and inventory export) in the Command Palette, the Explorer menu, the editor title menu and the viewer toolbar. Everything free stays visible."
+        },
+        "zovoRadon.askForRating": {
+          "type": "boolean",
+          "default": true,
+          "description": "Ask once for a store rating after 3 Radon reports open without an error across 2 days. Choosing No thanks never asks again. Nothing is sent anywhere."
+        },
+        "zovoRadon.showSupportLinks": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the small Rate, More free tools and Zovo Pro links at the bottom of the viewer. Nothing is sent anywhere."
+        },
+        "zovo.radon.trial.enabled": {
+          "type": "boolean",
+          "default": true,
+          "description": "Show the 7-day Zovo Pro trial button in the Pro panel."
+        }
+      }
+    },
+    "walkthroughs": [
+      {
+        "id": "zovoRadon.start",
+        "title": "Get started with Radon Report Viewer",
+        "description": "Inspect Python Radon JSON complexity reports offline in VS Code.",
+        "steps": [
+          {
+            "id": "open",
+            "title": "Open a Radon JSON report",
+            "description": "Click any radon.json, radon-report.json, or *.radon.json file in the Explorer, or run Open in Radon Report Viewer.\n[Open the sample Radon report](command:zovoRadon.openSample)",
+            "media": {
+              "image": "images/screenshot.png",
+              "altText": "A Radon JSON report open in the viewer showing cyclomatic complexity ranks, hotspots, modules, and findings."
+            },
+            "completionEvents": [
+              "onCommand:zovoRadon.openSample"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "test": "node scripts/test.js",
+    "package": "npx -y @vscode/vsce@3 package --no-dependencies"
+  },
+  "sponsor": {
+    "url": "https://github.com/sponsors/theluckystrike/sponsorships?tier_id=679878"
+  }
+}

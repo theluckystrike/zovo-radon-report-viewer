@@ -1,0 +1,60 @@
+{
+  "billing/checkout.py": [
+    {
+      "type": "method",
+      "rank": "D",
+      "name": "process_subscription_checkout",
+      "classname": "CheckoutOrchestrator",
+      "lineno": 42,
+      "endline": 148,
+      "col_offset": 4,
+      "complexity": 24,
+      "closures": []
+    },
+    {
+      "type": "method",
+      "rank": "D",
+      "name": "calculate_tax_jurisdiction",
+      "classname": "CheckoutOrchestrator",
+      "lineno": 155,
+      "endline": 240,
+      "col_offset": 4,
+      "complexity": 23,
+      "closures": []
+    }
+  ],
+  "billing/webhooks.py": [
+    {
+      "type": "function",
+      "rank": "E",
+      "name": "dispatch_stripe_event",
+      "lineno": 18,
+      "endline": 176,
+      "col_offset": 0,
+      "complexity": 38,
+      "closures": []
+    },
+    {
+      "type": "function",
+      "rank": "D",
+      "name": "reconcile_refund_ledger",
+      "lineno": 182,
+      "endline": 265,
+      "col_offset": 0,
+      "complexity": 26,
+      "closures": []
+    }
+  ],
+  "auth/tokens.py": [
+    {
+      "type": "function",
+      "rank": "C",
+      "name": "validate_jwt_claims",
+      "lineno": 31,
+      "endline": 94,
+      "col_offset": 0,
+      "complexity": 14,
+      "closures": []
+    }
+  ]
+}

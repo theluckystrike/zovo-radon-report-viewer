@@ -1,0 +1,93 @@
+{
+  "billing/checkout.py": [
+    {
+      "type": "method",
+      "rank": "F",
+      "name": "process_subscription_checkout",
+      "classname": "CheckoutOrchestrator",
+      "lineno": 42,
+      "endline": 218,
+      "col_offset": 4,
+      "complexity": 44,
+      "closures": [
+        {
+          "type": "function",
+          "rank": "C",
+          "name": "apply_proration_rules",
+          "lineno": 110,
+          "endline": 152,
+          "col_offset": 8,
+          "complexity": 13,
+          "closures": []
+        }
+      ]
+    },
+    {
+      "type": "method",
+      "rank": "D",
+      "name": "calculate_tax_jurisdiction",
+      "classname": "CheckoutOrchestrator",
+      "lineno": 225,
+      "endline": 310,
+      "col_offset": 4,
+      "complexity": 23,
+      "closures": []
+    }
+  ],
+  "billing/webhooks.py": [
+    {
+      "type": "function",
+      "rank": "E",
+      "name": "dispatch_stripe_event",
+      "lineno": 18,
+      "endline": 164,
+      "col_offset": 0,
+      "complexity": 34,
+      "closures": []
+    },
+    {
+      "type": "function",
+      "rank": "B",
+      "name": "verify_webhook_signature",
+      "lineno": 170,
+      "endline": 195,
+      "col_offset": 0,
+      "complexity": 7,
+      "closures": []
+    }
+  ],
+  "auth/tokens.py": [
+    {
+      "type": "function",
+      "rank": "D",
+      "name": "validate_jwt_claims",
+      "lineno": 31,
+      "endline": 112,
+      "col_offset": 0,
+      "complexity": 22,
+      "closures": []
+    },
+    {
+      "type": "function",
+      "rank": "A",
+      "name": "hash_refresh_token",
+      "lineno": 118,
+      "endline": 132,
+      "col_offset": 0,
+      "complexity": 3,
+      "closures": []
+    }
+  ],
+  "analytics/pipeline.py": [
+    {
+      "type": "function",
+      "rank": "C",
+      "name": "aggregate_mrr_cohorts",
+      "lineno": 14,
+      "endline": 88,
+      "col_offset": 0,
+      "complexity": 15,
+      "closures": []
+    }
+  ]
+}
